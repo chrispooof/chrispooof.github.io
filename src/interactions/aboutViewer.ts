@@ -3,7 +3,7 @@ import { BaseOverlay } from './baseOverlay'
 
 const PARAGRAPHS = [
   `Hello! My name is Christian Bjerre-Fernandes. I studied Computer Science at the University of Chicago and graduated in 2021. I love to study languages and learn about other cultures. I took Japanese and Norwegian during college and continue to study Japanese even now.`,
-  `I am currently a Senior Associate Software Engineer at Capital One with an AWS Solutions Architect certification. I work as a full-stack developer and data engineer on Capital One's Slingshot SaaS product.`,
+  `I am currently a Software Engineer at CoStar Group with an AWS Solutions Architect certification. A majority of my experience has been full-stack developer (more backend leaning) with some data engineer experience.`,
   `Outside of work, I love to play RPGs like Elden Ring and other souls-like games in addition to battle royales like Apex Legends (I main Horizon). I love watching movies (The Prestige, Lincoln Lawyer, etc.) and shows of all kinds (Bojack Horseman, Love is Blind, etc.), photography, and reading all sorts of things (manga, comics, fiction, etc.). I'm also very active and enjoy pickleball, biking, volleyball, and running.`,
 ]
 
